@@ -535,7 +535,7 @@ const TPLS=[
  ['كتابة آلة',{text:'اكتب هنا...',size:8,weight:700,anim:'type',y:.5,color:'#7CFFB2',bgOn:true,bg:'#000000aa'}],
  ['اقتباس',{text:'"اكتب الاقتباس هنا"',size:7,weight:400,anim:'fade',y:.5,color:'#ffffff',bgOn:true,bg:'#00000088'}]];
 function applyTpl(i){const x=addText();Object.assign(x,TPLS[i][1]);commit();refreshAll()}
-const SUBPRE=[['كلاسيك',{color:'#ffffff',bg:true,size:5.4,pos:88}],['أصفر بارز',{color:'#ffe14d',bg:false,size:6.2,pos:86}],['سينمائي',{color:'#ffffff',bg:false,size:4.6,pos:90}],['كبير للموبايل',{color:'#ffffff',bg:true,size:7.2,pos:80}],['كاريوكي أصفر',{color:'#ffffff',bg:false,size:7,pos:82,kar:true,khc:'#ffe14d'}],['كاريوكي نيون',{color:'#ffffff',bg:true,size:6.4,pos:84,kar:true,khc:'#19d3c5'}]];
+const SUBPRE=[['كلاسيك',{color:'#ffffff',bg:true,size:5.4,pos:88}],['أصفر بارز',{color:'#ffe14d',bg:false,size:6.2,pos:86}],['سينمائي',{color:'#ffffff',bg:false,size:4.6,pos:90}],['كبير للموبايل',{color:'#ffffff',bg:true,size:7.2,pos:80}],['كاريوكي أصفر',{color:'#ffffff',bg:false,size:7,pos:82,kar:true,khc:'#ffe14d'}],['كاريوكي نيون',{color:'#ffffff',bg:true,size:6.4,pos:84,kar:true,khc:'#19d3c5'}],['كاريوكي وردي',{color:'#ffd1f0',bg:false,size:6.8,pos:82,kar:true,khc:'#ff7ab8'}]];
 function applySubPre(i){Object.assign(S.subStyle,SUBPRE[i][1]);commit();renderPanel();dirty=true}
 function panelAudio(){
   const u=S.sel&&S.sel.k==='audio'?selObj():null;
@@ -784,6 +784,8 @@ const PACKS=[
  {n:'📼 ريترو VHS',aspect:'4:3',clip:{fit:'cover',preset:'vintage',fx:'vhs',fxs:70,temp:20},sub:{kar:false,color:'#ffe14d',bg:false,size:5.2,pos:88}},
  {n:'✨ نظيف ومشرق',aspect:'16:9',clip:{fit:'contain',preset:'vivid',fx:'none',b:105,c:105,temp:0},sub:{kar:false,color:'#ffffff',bg:true,size:5.4,pos:88}},
  {n:'🔥 ديناميك',aspect:'9:16',clip:{fit:'cover',preset:'neon',fx:'pulse',fxs:50,kb:0},sub:{kar:true,khc:'#19d3c5',color:'#ffffff',bg:true,size:6.4,pos:80}},
+ {n:'🎙 بودكاست وشرح',aspect:'9:16',clip:{fit:'cover',preset:'hdr',fx:'none',zoom:100,kb:4},sub:{kar:true,khc:'#ffe14d',color:'#ffffff',bg:true,size:7.4,pos:78}},
+ {n:'🍳 أكل ووصفات',aspect:'9:16',clip:{fit:'cover',preset:'golden',fx:'none',zoom:108,kb:10,temp:10},sub:{kar:false,color:'#ffffff',bg:true,size:6.6,pos:84}},
  {n:'⚪ إلغاء الستايل',aspect:null,clip:{preset:'none',fx:'none',temp:0,tint:0,b:100,c:100,s:100,h:0,bl:0,kb:0,zoom:100,vig:false},sub:{kar:false}}];
 function applyPack(i){const k=PACKS[i];if(!k)return;if(k.aspect){S.aspect=k.aspect;setCanvasSize(quality)}S.clips.forEach(c=>Object.assign(c,k.clip));Object.assign(S.subStyle,k.sub);commit();refreshAll();toast('اتطبق ستايل '+k.n.replace(/^\S+\s/,'')+' ✅')}
 /* ---------- title cards ---------- */
