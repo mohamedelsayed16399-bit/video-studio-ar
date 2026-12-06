@@ -2,7 +2,7 @@
 // المشروع: video-studio-ar | الكاش مُصدَّر: video-studio-ar-pwa-v3-76413ec4
 // الدمج: انسخ ملفات الحزمة إلى جذر المستودع بجوار index.html ثم سجّل sw.js (انظر install.js)
 // إصلاح 2026-12-06: كان CORE يخزّن القشرة فقط ويفتقد app.js وstyle.css وadd2..add11.js ففشل الإقلاع الأوفلاين — أُضيفت كل ملفات التطبيق (12 ملفاً)
-const CACHE = 'video-studio-ar-pwa-v4';
+const CACHE = 'video-studio-ar-pwa-v5';
 const CORE = ["./", "./index.html", "./offline.html", "./manifest.json", "./icon.svg", "./install.js", "./style.css", "./app.js", "./add2.js", "./add3.js", "./add4.js", "./add5.js", "./add6.js", "./add7.js", "./add8.js", "./add9.js", "./add10.js", "./add11.js"];
 self.addEventListener('install', (e) => {
   self.skipWaiting();
