@@ -113,3 +113,11 @@ input[type=color]{height:44px}
 #tabs button{min-height:44px}
 .asset button{min-height:44px}
 .row.emo button{min-height:44px;min-width:44px}
+
+/* sim-fix3: narrow-viewport (200% zoom / 320px) overflow */
+#top{flex-wrap:wrap}
+.brand{min-width:0}
+.tlbar{flex-wrap:wrap;gap:4px}
+.zm input{max-width:38vw}
+#panel{min-width:0}
+#tl{min-width:0}
