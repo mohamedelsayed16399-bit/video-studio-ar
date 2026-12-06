@@ -104,3 +104,11 @@ video.res{width:100%;border-radius:10px;background:#000;margin-top:8px}
 
 .blk.ovl{background-color:#c27a1e;background-size:auto 100%;background-repeat:no-repeat}
 .row.emo{display:flex}.row.emo button{font-size:20px;padding:4px;min-width:0}
+/* sim-fix2: tap targets ≥44px */
+button{min-height:44px;min-width:44px}
+.ib{width:44px}
+input[type=text],input[type=number],input[type=color],select{min-height:44px}
+input[type=color]{height:44px}
+#tabs button{min-height:44px}
+.asset button{min-height:44px}
+.row.emo button{min-height:44px;min-width:44px}
